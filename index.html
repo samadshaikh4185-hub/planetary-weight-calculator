@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <video autoplay muted loop playsinline id="bg-video">
+        <source src="galaxy.mp4" type="video/mp4">
+    </video>
+    <div class="container">
+        <div class="input">
+            <h1>Calculate a mass of an object on a planet</h1>
+            <input type="number" placeholder="Mass in Kg" id="mass">
+            <select name="planet" id="planet">
+                <option value="Earth">Earth</option>
+                <option value="Mercury">Mercury</option>
+                <option value="Venus">Venus</option>
+                <option value="Mars">Mars</option>
+                <option value="Jupiter">Jupiter</option>
+                <option value="Saturn">Saturn</option>
+                <option value="Uranus">Uranus</option>
+                <option value="Neptune">Neptune</option>
+            </select>
+            <button id="button">Calculate Weight</button>
+            <p id="error-msg"></p>
+        </div>
+        <div class="result">
+            <div class=" planet-display">
+                <img src="" alt="" id="image">
+                <h1 id="image-name"></h1>
+            </div>
+            <div id="weight-result">
+                <h1>Your weight will Appear Here</h1>
+                <p id="answer"></p>
+                
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
